@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drop-in breathwork session with Simon Breslin</title>
+<meta name="description" content="A soft introduction to breathwork. Wednesday 27th January, 8.30 to 9.30pm, Clondalkin. All welcome, no experience necessary.">
+<meta name="theme-color" content="#003b64">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Drop-in breathwork session with Simon Breslin">
+<meta property="og:description" content="Wednesday 27th January, 8.30 to 9.30pm, Clondalkin. All welcome, no experience necessary.">
+<meta property="og:url" content="https://breslinsimon-code.github.io/drop-in/">
+<meta property="og:image" content="https://breslinsimon-code.github.io/drop-in/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23003b64'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%2351baea'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Montserrat;font-weight:400;font-display:swap;src:url(assets/montserrat-400.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:500;font-display:swap;src:url(assets/montserrat-500.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:700;font-display:swap;src:url(assets/montserrat-700.woff2) format("woff2")}
+:root{--navy:#003b64;--sky:#51baea;--yellow:#fdca0b;--pale:#eaf0f3;--card:#f4f7f8;--muted:#435b6b}
+*{box-sizing:border-box;margin:0}
+body{font:400 1rem/1.65 Montserrat,sans-serif;color:var(--navy);background:var(--pale);-webkit-text-size-adjust:100%}
+.wrap{max-width:40rem;margin:0 auto;padding:0 1.5rem}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+
+.hero{background:var(--navy);color:var(--card);text-align:center;padding:3rem 0 5.5rem;clip-path:polygon(0 0,100% 0,100% calc(100% - 2.5rem),0 100%)}
+.eyebrow{font-size:.75rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--sky)}
+h1{font-size:clamp(2rem,8vw,2.75rem);line-height:1.15;font-weight:700;margin:1rem 0;text-wrap:balance}
+.lead{font-size:1.0625rem;text-wrap:balance}
+.when{margin:1.5rem 0 1.75rem;font-weight:700;font-size:1.0625rem;line-height:1.5}
+.when span{display:block;font-weight:400;font-size:1rem}
+.choices{display:grid;gap:.75rem;max-width:23rem;margin:0 auto}
+.btn{display:block;padding:.95rem 1rem;border-radius:4px;border:2px solid var(--sky);color:#fff;font-weight:500;line-height:1.35;text-decoration:none;transition:background-color .15s}
+.btn:hover{background:rgba(81,186,234,.18)}
+.btn.main{background:var(--yellow);border-color:var(--yellow);color:var(--navy);font-weight:700;font-size:1.0625rem}
+.btn.main:hover{background:#ffd640}
+
+section{padding:2.25rem 0}
+h2{font-size:1.375rem;line-height:1.3;font-weight:700;margin-bottom:.75rem}
+section p+p{margin-top:.75rem}
+ul{list-style:none;padding:0;margin-top:1rem}
+li{padding:.4rem 0 .4rem 1.5rem;position:relative;font-weight:500}
+li::before{content:"";position:absolute;left:0;top:.95em;width:.6rem;height:.6rem;border-radius:50%;background:var(--sky)}
+.white{background:var(--card)}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1.5rem;margin-top:1rem}
+.full{grid-column:1/-1}
+dt{font-size:.875rem;color:var(--muted)}
+dd{margin:0;font-weight:500;line-height:1.45}
+.about{display:flex;gap:1.25rem;align-items:flex-start}
+.about img{width:5.25rem;height:5.25rem;border-radius:50%;object-fit:cover;object-position:50% 15%;flex:none}
+footer{background:var(--navy);color:var(--card);text-align:center;padding:2.25rem 0}
+footer a{display:inline-block;padding:.5rem .75rem;font-weight:500;text-underline-offset:.25em}
+footer .insta{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;vertical-align:middle}
+.insta span{text-decoration:underline;text-underline-offset:.25em}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <p class="eyebrow">Drop-in breathwork session</p>
+  <h1>An hour to slow down and breathe</h1>
+  <p class="lead">A soft introduction to breathwork with Simon Breslin. All welcome, no experience necessary.</p>
+  <p class="when">Wednesday 27th January<span>8.30 to 9.30pm, Clondalkin</span></p>
+  <nav class="choices" aria-label="Let Simon know">
+    <a class="btn main" id="in" href="https://docs.google.com/forms/d/e/1FAIpQLScalpu2UT1LAKXnTjKH2oJtFWoXAYxnwns1r-P__TJpxNiHJw/viewform?usp=pp_url&amp;entry.4850912=Count%20me%20in%20for%20the%2027th">Count me in for the 27th</a>
+    <a class="btn" id="later" href="https://docs.google.com/forms/d/e/1FAIpQLScalpu2UT1LAKXnTjKH2oJtFWoXAYxnwns1r-P__TJpxNiHJw/viewform?usp=pp_url&amp;entry.4850912=Interested%2C%20but%20can%27t%20make%20the%2027th">Interested, but can't make the 27th</a>
+    <a class="btn" id="info" href="https://docs.google.com/forms/d/e/1FAIpQLScalpu2UT1LAKXnTjKH2oJtFWoXAYxnwns1r-P__TJpxNiHJw/viewform?usp=pp_url&amp;entry.4850912=I%27d%20like%20more%20information">I'd like more information</a>
+  </nav>
+</div></header>
+
+<main>
+<section><div class="wrap">
+  <h2>What it's about</h2>
+  <p>Breathing is something we're all doing already. The goal is simple: learn to use it a little better, day to day.</p>
+  <p>It can support:</p>
+  <ul>
+    <li>Better sleep, focus and energy</li>
+    <li>Lower stress levels</li>
+    <li>Improved sports performance</li>
+  </ul>
+</div></section>
+
+<section class="white"><div class="wrap">
+  <h2>The details</h2>
+  <dl>
+    <div><dt>First session</dt><dd>Wed 27th January 2027</dd></div>
+    <div><dt>Time</dt><dd>8.30 to 9.30pm</dd></div>
+    <div class="full"><dt>Where</dt><dd>St Joseph's Boys' National School, Clondalkin, D22 XD75</dd></div>
+    <div><dt>Cost</dt><dd>€20, pay on the night</dd></div>
+    <div><dt>Next dates</dt><dd>Wed 24th February<br>Wed 31st March</dd></div>
+  </dl>
+</div></section>
+
+<section><div class="wrap about">
+  <img src="assets/simon.jpg" alt="Simon Breslin" width="131" height="180">
+  <div>
+    <h2>Simon Breslin</h2>
+    <p>ICF-accredited coach and Oxygen Advantage Advanced Instructor, based in Clondalkin.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>Any questions, just give me a shout.</p>
+  <p><a href="tel:+353868566157">086 856 6157</a></p>
+  <p><a class="insta" href="https://www.instagram.com/the_flow_team/" aria-label="Instagram: the_flow_team"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor" stroke="none"/></svg><span>the_flow_team</span></a></p>
+  <p><a href="mailto:simon@theflowteam.ie">simon@theflowteam.ie</a></p>
+</div></footer>
+</body>
+</html>
